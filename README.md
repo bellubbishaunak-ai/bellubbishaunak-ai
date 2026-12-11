@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/bellubbishaunak-ai">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:172554,100:0E7490&height=220&section=header&text=Shaunak%20Bellubbishaunak&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=36&desc=Building%20tools%20for%20AI%2C%20developers%20%26%20better%20decisions&descAlignY=58&descSize=16" alt="Shaunak Bellubbishaunak — building tools for AI, developers and better decisions" />
+  <img src="./assets/profile-banner.svg" alt="Shaunlearnseverything — AI engineering, developer tools, and decision systems" width="100%" />
 </a>
 
 <a href="https://github.com/bellubbishaunak-ai?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
@@ -65,11 +65,6 @@ I build practical software around **AI engineering**, **developer tooling**, and
 </details>
 
 ## 📊 GitHub at a glance
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bellubbishaunak-ai&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" alt="GitHub stats for bellubbishaunak-ai" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bellubbishaunak-ai&layout=compact&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9" alt="Most used languages for bellubbishaunak-ai" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=bellubbishaunak-ai&theme=transparent&hide_border=true&ring=818CF8&fire=67E8F9&currStreakLabel=67E8F9" alt="GitHub contribution streak" />
